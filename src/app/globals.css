@@ -1,0 +1,46 @@
+@import 'tailwindcss';
+
+:root {
+  --fifthaisle-warm-cream: #f7f0e5;
+  --fifthaisle-coral: #f27c65;
+  --fifthaisle-yellow: #f4c66a;
+  --fifthaisle-sage: #8eaa91;
+  --fifthaisle-charcoal: #3f4142;
+  --fifthaisle-white: #ffffff;
+  --fifthaisle-light-grey: #f4f4f1;
+  --fifthaisle-border: #e5e1da;
+  --fifthaisle-muted: #777777;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: var(--fifthaisle-warm-cream);
+  color: var(--fifthaisle-charcoal);
+  font-family: var(--font-body), sans-serif;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--font-heading), sans-serif;
+  color: var(--fifthaisle-charcoal);
+}
+
+button,
+input,
+textarea,
+select {
+  font-family: inherit;
+}
+
+.container-shell {
+  width: min(1200px, calc(100vw - 2rem));
+  margin: 0 auto;
+}

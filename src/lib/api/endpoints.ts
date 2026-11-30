@@ -1,0 +1,28 @@
+export const apiEndpoints = {
+  health: '/api/health',
+  root: '/',
+  auth: {
+    register: '/api/v1/auth/register',
+    login: '/api/v1/auth/login',
+    google: '/api/v1/auth/google',
+    linkGoogleIdentity: '/api/v1/auth/identities/link',
+    verifyEmail: '/api/v1/auth/verify-email',
+    resendVerification: '/api/v1/auth/resend-verification',
+    forgotPassword: '/api/v1/auth/forgot-password',
+    resetPassword: '/api/v1/auth/reset-password',
+    csrf: '/api/v1/auth/csrf',
+    refresh: '/api/v1/auth/refresh',
+    logout: '/api/v1/auth/logout',
+  },
+  adminAuth: {
+    register: '/api/v1/admin/auth/register',
+    login: '/api/v1/admin/auth/login',
+    google: '/api/v1/admin/auth/google',
+    verifyOtp: '/api/v1/admin/auth/otp/verify',
+    resendOtp: '/api/v1/admin/auth/otp/resend',
+    csrf: '/api/v1/admin/auth/csrf',
+    refresh: '/api/v1/admin/auth/refresh',
+    logout: '/api/v1/admin/auth/logout',
+    current: '/api/v1/admin/auth/me',
+  },
+};
