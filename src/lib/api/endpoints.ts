@@ -25,4 +25,9 @@ export const apiEndpoints = {
     logout: '/api/v1/admin/auth/logout',
     current: '/api/v1/admin/auth/me',
   },
+  adminCategories: {
+    root: '/api/v1/admin/categories',
+    detail: (id: string) => `/api/v1/admin/categories/${id}`,
+    status: (id: string) => `/api/v1/admin/categories/${id}/status`,
+  },
 };

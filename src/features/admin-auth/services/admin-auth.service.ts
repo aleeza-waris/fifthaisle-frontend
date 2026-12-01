@@ -28,7 +28,7 @@ type RetryableAdminConfig = InternalAxiosRequestConfig & {
   _skipAdminRefresh?: boolean;
 };
 
-const adminApi = axios.create({
+export const adminApi = axios.create({
   baseURL: API_CONFIG.baseUrl,
   timeout: API_CONFIG.timeoutMs,
   withCredentials: true,
